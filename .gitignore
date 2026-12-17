@@ -30,3 +30,12 @@ Thumbs.db
 # AI agent instruction files (local only)
 /AGENT.md
 /CLAUDE.md
+
+# Local tooling and eBay image folders (not tracked)
+/.github/
+/.jetro/
+/.kilo/
+/.kiro/
+/.agents/
+/public/ebay-product-temp/
+/public/ebay-product-trash/
